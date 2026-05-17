@@ -1,0 +1,24 @@
+# The Sweet Crumbs CrumbCam
+
+Interactive cookie filter website for The Sweet Crumbs packaging QR experience.
+
+## Files
+
+- `index.html` is the main website file.
+- `css/styles.css` contains the full UI design.
+- `js/script.js` contains camera, eye tracking, snap, share, and download logic.
+- `assets/cookie.png` is the cookie filter image.
+
+## How to run in VS Code
+
+1. Open this folder in VS Code.
+2. Install the **Live Server** extension.
+3. Right click `index.html`.
+4. Click **Open with Live Server**.
+5. Allow camera permission in the browser.
+
+Camera access works on `localhost` or HTTPS. It may not work by directly opening the file with `file://`.
+
+## Packaging QR use
+
+After uploading this folder to Netlify, Vercel, GitHub Pages, or any HTTPS hosting, create a QR code from the hosted link and place it on the cookie packaging.
